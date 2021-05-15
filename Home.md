@@ -1,4 +1,5 @@
-# help files
+# Subcommands
 
-* [[cron]]
-* [[poll]]
+* [[/ppoll]]
+* [[/cron]]
+
