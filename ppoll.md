@@ -1,4 +1,4 @@
-# Poll Subcommand Help
+# Ppoll Subcommand Help
 
 ```
 クイックスタート:
