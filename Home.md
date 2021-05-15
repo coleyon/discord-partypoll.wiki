@@ -1,5 +1,5 @@
 # Subcommands
 
-* [[/ppoll]]
-* [[/cron]]
+* /[[ppoll]]
+* /[[cron]]
 
